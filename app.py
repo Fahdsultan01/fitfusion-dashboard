@@ -10,7 +10,7 @@ import base64
 # Set page config
 st.set_page_config(
     page_title="FitFusion",
-    page_icon="",
+    page_icon="🏥",
     layout="wide",
     initial_sidebar_state="expanded",
     menu_items={
@@ -533,7 +533,7 @@ def main():
     # Header
     st.markdown("""
     <div style="text-align: center; padding: 2rem 0;">
-    <h1>🏥 GYM FITNESS TRACKING</h1>
+    <h1> GYM FITNESS TRACKING</h1>
         <p style="font-size: 1.5rem; color: #60a5fa;">Transform Your Health Journey with Data-Driven Insights</p>
     </div>
     """,
