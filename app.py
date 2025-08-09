@@ -10,7 +10,7 @@ import base64
 # Set page config
 st.set_page_config(
     page_title="FitFusion",
-    page_icon="🏥",
+    page_icon="",
     layout="wide",
     initial_sidebar_state="expanded",
     menu_items={
@@ -278,12 +278,12 @@ def load_data():
     for file_path in possible_paths:
         try:
             df = pd.read_csv(file_path, encoding='utf-8')
-            st.success(f"Data loaded successfully from {file_path}")
+            st.success(f"Data loaded successfully")
             return df
         except UnicodeDecodeError:
             try:
                 df = pd.read_csv(file_path, encoding='latin1')
-                st.success(f"Data loaded successfully from {file_path} (latin1 encoding)")
+                st.success(f"Data loaded successfully (latin1 encoding)")
                 return df
             except:
                 continue
