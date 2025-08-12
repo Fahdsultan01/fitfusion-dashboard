@@ -533,7 +533,7 @@ def main():
     # Header
     st.markdown("""
     <div style="text-align: center; padding: 2rem 0;">
-    <h1> GYM FITNESS TRACKING</h1>
+    <h1> GYM PERFORMANCE TRACKING DASHBOARD</h1>
         <p style="font-size: 1.5rem; color: #60a5fa;">From Numbers to Next-Level Fitness</p>
     </div>
     """,
